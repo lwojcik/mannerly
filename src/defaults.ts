@@ -31,7 +31,6 @@ export const resolveOptions = (options: HttpClientOptions): ClientConfig => ({
   fetch: (url, init) => fetch(url, init),
   sleep: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
   now: () => Date.now(),
-  // eslint-disable-next-line sonarjs/pseudo-random -- request jitter, not security
   random: () => Math.random(),
   logger: SILENT_LOGGER,
   deadlineAt: null,
