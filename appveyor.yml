@@ -2,6 +2,10 @@ image: Ubuntu2404
 platform: x64
 stack: node lts/*
 
+branches:
+  only:
+    - main
+
 environment:
   HUSKY: "0"
 
